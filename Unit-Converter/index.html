@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Metric/Imperial Unit Conversion</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="header">Metric/Imperial Unit Conversion</div>
+
+    <div class="converter-box">
+      <div class="number-display">
+        <input type="number" id="input-number" placeholder="Enter a number" />
+        <p id="error-message"></p>
+      </div>
+      <br />
+      <button id="convert-btn">Convert</button>
+    </div>
+
+    <div class="conversion-section">
+      <h2>Length (Meter/Feet)</h2>
+
+      <p id="length-coversion"></p>
+      <!-- <p>20 meters = 65.616 feet | 20 feet = 6.096 meters</p> -->
+    </div>
+
+    <div class="conversion-section">
+      <h2>Volume (Liters/Gallons)</h2>
+      <p id="volume-coversion"></p>
+      <!-- <p>
+        <a href="#">20 liters = 5.284 gallons</a> |
+        <a href="#">20 gallons = 75.708 liters</a>
+      </p> -->
+    </div>
+
+    <div class="conversion-section">
+      <h2>Mass (Kilograms/Pounds)</h2>
+      <p id="mass-coversion"></p>
+      <!-- <p>20 kilos = 44.092 pounds | 20 pounds = 9.072 kilos</p> -->
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
